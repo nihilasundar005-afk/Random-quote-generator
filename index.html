@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Spark — Random Quote Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><span>daily<span style="color:var(--accent)">spark</span></span></div>
+      
+<div class="top-actions">
+    <button class="icon-btn" id="themeBtn" title="Toggle light/dark mode" aria-label="Toggle theme">☾</button>
+
+    <button class="icon-btn" id="favoriteBtn" title="Add to favorites" aria-label="Add to favorites">♡</button>
+
+    <!-- Documentation Button -->
+    <a href="Documentation.pdf" class="doc-btn" target="_blank">
+        📄 Documentation
+    </a>
+</div>
+
+    </header>
+
+    <div class="layout">
+      <main class="main-card">
+        <div class="eyebrow">A little inspiration goes a long way</div>
+        <h1>Words to brighten<br>your day.</h1>
+        <p class="subtitle">Take a breath. Find a thought. Keep moving forward.</p>
+
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All quotes</button>
+          <button class="filter" data-category="Motivation">Motivation</button>
+          <button class="filter" data-category="Success">Success</button>
+          <button class="filter" data-category="Life">Life</button>
+          <button class="filter" data-category="Happiness">Happiness</button>
+        </div>
+
+        <section class="quote-area" aria-live="polite">
+          <div class="quote-mark">“</div>
+          <p id="quoteText">The future depends on what you do today.</p>
+          <div class="quote-line"></div>
+          <div id="quoteAuthor">— Mahatma Gandhi</div>
+          <div class="quote-category" id="quoteCategory">Motivation</div>
+        </section>
+
+        <div class="controls">
+          <button class="primary" id="newQuoteBtn">✦ &nbsp; New quote</button>
+          <button class="secondary" id="copyBtn">▢ &nbsp; Copy</button>
+          <button class="secondary" id="shareBtn">↗ &nbsp; Share</button>
+          <button class="secondary" id="downloadBtn">↓ &nbsp; Save image</button>
+        </div>
+        <div class="bottom-note">
+          <span>Made for curious minds ✨</span>
+          <span><span id="quoteCount">20</span> quotes to explore</span>
+        </div>
+      </main>
+
+      <aside class="side-card">
+        <h2 class="side-title">Your inspiration space</h2>
+        <div class="stat"><strong id="shownCount">1</strong><span>Quotes discovered this visit</span></div>
+        <div class="stat"><strong id="savedCount">0</strong><span>Quotes in your favorites</span></div>
+        <h2 class="side-title">Saved favorites</h2>
+        <div class="favorite-list" id="favoriteList"><p class="empty">Your favorite quotes will appear here. Tap the ♡ button to save one.</p></div>
+      </aside>
+    </div>
+  </div>
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
